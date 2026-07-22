@@ -1,0 +1,11 @@
+{
+  "pattern": "glider",
+  "size": 40,
+  "steps": 200,
+  "classification": "oscilante (período=160)",
+  "period_detected": 160,
+  "period_start": 0,
+  "final_density": 0.003125,
+  "max_entropy": 0.1623030702489513,
+  "mean_entropy": 0.16230307024895127
+}

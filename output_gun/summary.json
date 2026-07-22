@@ -1,0 +1,11 @@
+{
+  "pattern": "gosper_glider_gun",
+  "size": 50,
+  "steps": 250,
+  "classification": "não convergente no horizonte simulado",
+  "period_detected": null,
+  "period_start": null,
+  "final_density": 0.022,
+  "max_entropy": 1.6942221423574997,
+  "mean_entropy": 1.0708237247419425
+}

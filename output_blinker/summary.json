@@ -1,0 +1,11 @@
+{
+  "pattern": "blinker",
+  "size": 20,
+  "steps": 20,
+  "classification": "oscilante (período=2)",
+  "period_detected": 2,
+  "period_start": 0,
+  "final_density": 0.0075,
+  "max_entropy": 0.37721835302679585,
+  "mean_entropy": 0.37721835302679596
+}

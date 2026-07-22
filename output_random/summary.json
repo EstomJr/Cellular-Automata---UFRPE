@@ -1,0 +1,11 @@
+{
+  "pattern": "random",
+  "size": 60,
+  "steps": 300,
+  "classification": "não convergente no horizonte simulado",
+  "period_detected": null,
+  "period_start": null,
+  "final_density": 0.06944444444444445,
+  "max_entropy": 8.34281298001293,
+  "mean_entropy": 3.6094142941515384
+}
